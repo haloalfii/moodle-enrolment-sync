@@ -1,0 +1,11 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+require dirname(__DIR__) . '/vendor/autoload.php';
+
+use EnrolmentSync\Cli\ConsoleApplication;
+
+$app = new ConsoleApplication();
+exit($app->run($argv));
