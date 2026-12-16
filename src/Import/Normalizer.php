@@ -24,7 +24,7 @@ final class Normalizer
 
     public static function normalizeEmail(string $raw): string
     {
-        $cleaned = preg_replace('/^\x{FEFF}|[\x00-\x1F\x7F]/u', '', $raw) ?? $raw;
+        $cleaned = preg_replace('/[\x{FEFF}\x00-\x1F\x7F]/u', '', $raw) ?? $raw;
         $trimmed = self::trimUnicode($cleaned);
 
         return mb_strtolower($trimmed, 'UTF-8');
