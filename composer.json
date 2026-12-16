@@ -1,0 +1,29 @@
+{
+  "name": "moodle/enrolment-sync",
+  "description": "SIS CSV to PostgreSQL Enrolment Sync tool (CLI, HTTP API, Web UI, MCP)",
+  "type": "project",
+  "require": {
+    "php": "^8.4",
+    "ext-intl": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "ext-pdo": "*",
+    "ext-pdo_pgsql": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "EnrolmentSync\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "EnrolmentSync\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}

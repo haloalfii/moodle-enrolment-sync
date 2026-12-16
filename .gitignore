@@ -1,0 +1,7 @@
+/vendor/
+/web/node_modules/
+/web/dist/
+/var/
+.env
+*.log
+.phpunit.result.cache
