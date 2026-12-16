@@ -5,3 +5,5 @@
 .env
 *.log
 .phpunit.result.cache
+
+*.tsbuildinfo
